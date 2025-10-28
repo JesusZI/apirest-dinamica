@@ -1,0 +1,17 @@
+/vendor/
+/php_error_log
+/.env
+/.idea/
+.vscode/
+*.log
+.DS_Store
+node_modules/
+
+# Composer
+composer.phar
+
+# OS files
+Thumbs.db
+
+# Optional: composer.lock if you prefer not to track it
+# composer.lock
